@@ -1,4 +1,5 @@
-# 21 issues grouped by DataCite property
+# 21 distinct issues grouped by DataCite property 
+_#12361 is in two groups, publicationYear and dates_
 
 ## alternateIdentifiers
 1) [#12303](https://github.com/IQSS/dataverse/issues/12303): add Previous Dataset Persistent ID to the Alternate Identifier property (OpenAIRE)
