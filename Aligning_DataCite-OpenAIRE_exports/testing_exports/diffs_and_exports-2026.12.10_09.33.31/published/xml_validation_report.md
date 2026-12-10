@@ -1,6 +1,6 @@
-# XML validation report (unpublished datasets)
+# XML validation report (published datasets)
 
-Created: 2026-12-09 16:09:03
+Created: 2026-12-10 09:34:10
 
 ## Summary
 
@@ -15,7 +15,7 @@ Created: 2026-12-09 16:09:03
 
 ### oai_datacite - CC0
 
-File: `oai_datacite_export-CC0-U7T7KN-unpublished.xml`
+File: `oai_datacite_export-CC0-TDYYYL-published.xml`
 
 2 error(s)
 
@@ -26,7 +26,7 @@ File: `oai_datacite_export-CC0-U7T7KN-unpublished.xml`
 
 ### oai_datacite - custom_terms
 
-File: `oai_datacite_export-custom_terms-IW14VK-unpublished.xml`
+File: `oai_datacite_export-custom_terms-WKHHOJ-published.xml`
 
 2 error(s)
 
