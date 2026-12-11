@@ -1,5 +1,5 @@
-<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://datacite.org/schema/kernel-4" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4.1/metadata.xsd">
-    <identifier identifierType="DOI">10.5072/FK2/WKHHOJ</identifier>
+<resource xmlns="http://datacite.org/schema/kernel-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4.7/metadata.xsd">
+    <identifier identifierType="DOI">10.70122/FK2/GEK5J3</identifier>
     <creators>
         <creator>
             <creatorName nameType="Personal">Finch, Fiona</creatorName>
@@ -12,7 +12,7 @@
             <givenName>Julian</givenName>
             <familyName>Gautier</familyName>
             <nameIdentifier nameIdentifierScheme="ORCID" schemeURI="https://orcid.org">https://orcid.org/0000-0001-9229-5317</nameIdentifier>
-            <affiliation affiliationIdentifier="https://ror.org/03vek6s52" schemeURI="https://ror.org" affiliationIdentifierScheme="ROR">Harvard University</affiliation>
+            <affiliation affiliationIdentifier="https://ror.org/03vek6s52" schemeURI="https://ror.org" affiliationIdentifierScheme="ROR">https://ror.org/03vek6s52</affiliation>
         </creator>
         <creator>
             <creatorName nameType="Personal">Universidad de Los Andes</creatorName>
@@ -62,11 +62,11 @@
         </creator>
     </creators>
     <titles>
-        <title>Custom terms dataset</title>
+        <title>CC0 dataset</title>
         <title titleType="Subtitle">Subtitle</title>
         <title titleType="AlternativeTitle">Alternative Title</title>
     </titles>
-    <publisher>Harvard Dataverse</publisher>
+    <publisher>Root</publisher>
     <publicationYear>2026</publicationYear>
     <subjects>
         <subject>Social Sciences</subject>
@@ -78,6 +78,14 @@
         <subject schemeURI="https://topicclassificationcontrolledvocabularyurl.org" subjectScheme="Topic Classification Controlled Vocabulary Name">Topic Classification</subject>
     </subjects>
     <contributors>
+        <contributor contributorType="Producer">
+            <contributorName nameType="Personal">Producer Name</contributorName>
+            <affiliation>Producer Affiliation</affiliation>
+        </contributor>
+        <contributor contributorType="Distributor">
+            <contributorName nameType="Personal">Distributor Name</contributorName>
+            <affiliation>Distributor Affiliation</affiliation>
+        </contributor>
         <contributor contributorType="ContactPerson">
             <contributorName nameType="Personal">Finch, Fiona</contributorName>
             <givenName>Fiona</givenName>
@@ -89,10 +97,6 @@
             <familyName>Finch</familyName>
             <affiliation>Penn State</affiliation>
         </contributor>
-        <contributor contributorType="Producer">
-            <contributorName>Producer Name</contributorName>
-            <affiliation>Producer Affiliation</affiliation>
-        </contributor>
         <contributor contributorType="DataCollector">
             <contributorName nameType="Organizational">Data Collector Name</contributorName>
         </contributor>
@@ -103,79 +107,75 @@
             <contributorName nameType="Organizational">Data Manager Name</contributorName>
         </contributor>
         <contributor contributorType="Editor">
-            <contributorName>Editor Name</contributorName>
+            <contributorName nameType="Personal">Editor Name</contributorName>
         </contributor>
         <contributor contributorType="HostingInstitution">
-            <contributorName>Hosting Institution Name</contributorName>
+            <contributorName nameType="Personal">Hosting Institution Name</contributorName>
         </contributor>
         <contributor contributorType="ProjectLeader">
-            <contributorName>Project Leader Name</contributorName>
+            <contributorName nameType="Personal">Project Leader Name</contributorName>
         </contributor>
         <contributor contributorType="ProjectManager">
-            <contributorName>Project Manager Name</contributorName>
+            <contributorName nameType="Personal">Project Manager Name</contributorName>
         </contributor>
         <contributor contributorType="ProjectMember">
-            <contributorName>Project Member Name</contributorName>
+            <contributorName nameType="Personal">Project Member Name</contributorName>
         </contributor>
         <contributor contributorType="RelatedPerson">
             <contributorName nameType="Organizational">Related Person Name</contributorName>
         </contributor>
         <contributor contributorType="Researcher">
-            <contributorName>Researcher Name</contributorName>
+            <contributorName nameType="Personal">Researcher Name</contributorName>
         </contributor>
         <contributor contributorType="ResearchGroup">
             <contributorName nameType="Organizational">Research Group Name</contributorName>
         </contributor>
         <contributor contributorType="RightsHolder">
-            <contributorName>Rights Holder Name</contributorName>
+            <contributorName nameType="Personal">Rights Holder Name</contributorName>
         </contributor>
         <contributor contributorType="Sponsor">
-            <contributorName>Sponsor Name</contributorName>
+            <contributorName nameType="Personal">Sponsor Name</contributorName>
         </contributor>
         <contributor contributorType="Supervisor">
-            <contributorName>Supervisor Name</contributorName>
+            <contributorName nameType="Personal">Supervisor Name</contributorName>
         </contributor>
         <contributor contributorType="Translator">
-            <contributorName>Translator Name</contributorName>
+            <contributorName nameType="Personal">Translator Name</contributorName>
         </contributor>
         <contributor contributorType="WorkPackageLeader">
-            <contributorName>Work Package Leader Name</contributorName>
+            <contributorName nameType="Personal">Work Package Leader Name</contributorName>
         </contributor>
         <contributor contributorType="Other">
-            <contributorName>Other Name</contributorName>
+            <contributorName nameType="Personal">Other Name</contributorName>
         </contributor>
         <contributor contributorType="Other">
-            <contributorName>Contributor Name with no Contributor Type chosen</contributorName>
-        </contributor>
-        <contributor contributorType="Distributor">
-            <contributorName>Distributor Name</contributorName>
-            <affiliation>Distributor Affiliation</affiliation>
+            <contributorName nameType="Personal">Contributor Name with no Contributor Type chosen</contributorName>
         </contributor>
     </contributors>
     <dates>
-        <date dateType="Issued">2026-12-10</date>
+        <date dateType="Issued">2026-12-11</date>
         <date dateType="Created">2001-01-01</date>
         <date dateType="Submitted">2003-01-01</date>
-        <date dateType="Available">2026-12-10</date>
+        <date dateType="Collected">/2001</date>
+        <date dateType="Collected">2002-05/2002-06</date>
+        <date dateType="Collected">2003-05-03/2003-05-04</date>
+        <date dateType="Collected">2004/</date>
+        <date dateType="Collected">2005-05/</date>
+        <date dateType="Collected">2006-05-03/</date>
+        <date dateType="Collected">/2007</date>
+        <date dateType="Collected">/2008-05</date>
+        <date dateType="Collected">/2009-05-03</date>
         <date dateType="Other" dateInformation="Time period covered by the data">2000/2001</date>
         <date dateType="Other" dateInformation="Time period covered by the data">2002-05/2002-06</date>
         <date dateType="Other" dateInformation="Time period covered by the data">2003-05-03/2003-05-04</date>
-        <date dateType="Other" dateInformation="Time period covered by the data">2004/null</date>
-        <date dateType="Other" dateInformation="Time period covered by the data">2005-05/null</date>
-        <date dateType="Other" dateInformation="Time period covered by the data">2006-05-03/null</date>
-        <date dateType="Other" dateInformation="Time period covered by the data">null/2007</date>
-        <date dateType="Other" dateInformation="Time period covered by the data">null/2008-05</date>
-        <date dateType="Other" dateInformation="Time period covered by the data">null/2009-05-03</date>
-        <date dateType="Collected">200/2001</date>
-        <date dateType="Collected">2002-05/2002-06</date>
-        <date dateType="Collected">2003-05-03/2003-05-04</date>
-        <date dateType="Collected">2004/null</date>
-        <date dateType="Collected">2005-05/null</date>
-        <date dateType="Collected">2006-05-03/null</date>
-        <date dateType="Collected">null/2007</date>
-        <date dateType="Collected">null/2008-05</date>
-        <date dateType="Collected">null/2009-05-03</date>
+        <date dateType="Other" dateInformation="Time period covered by the data">2004/</date>
+        <date dateType="Other" dateInformation="Time period covered by the data">2005-05/</date>
+        <date dateType="Other" dateInformation="Time period covered by the data">2006-05-03/</date>
+        <date dateType="Other" dateInformation="Time period covered by the data">/2007</date>
+        <date dateType="Other" dateInformation="Time period covered by the data">/2008-05</date>
+        <date dateType="Other" dateInformation="Time period covered by the data">/2009-05-03</date>
     </dates>
+    <language>alu</language>
     <resourceType resourceTypeGeneral="Dataset">Data Type</resourceType>
     <alternateIdentifiers>
         <alternateIdentifier alternateIdentifierType="Other Identifier Agency1">1234</alternateIdentifier>
@@ -188,8 +188,9 @@
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ARK">12345</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="arXiv">12345</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="bibcode">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="cstr">CSTR:16666.11.nbsdc.J0V2mNIU</relatedIdentifier>
-        <relatedIdentifier relationType="IsCitedBy" relatedIdentifierType="DOI">doi:10.70122/FK2/AAAAAA</relatedIdentifier>
+        <relatedIdentifier relationType="IsCitedBy" relatedIdentifierType="DOI">10.70122/FK2/AAAAAA</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="DOI">10.70122/FK2/BBBBBB</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="DOI">10.70122/FK2/CCCCCC</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="EAN13">12345</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="EISSN">12345</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="Handle">hdl:1902.1/00021</relatedIdentifier>
@@ -201,12 +202,11 @@
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="PMID">12345</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="PURL">12345</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="UPC">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="URL">12345</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="URN">12345</relatedIdentifier>
     </relatedIdentifiers>
     <sizes>
         <size>39922</size>
-        <size>37</size>
+        <size>16</size>
     </sizes>
     <formats>
         <format>image/png</format>
@@ -215,49 +215,40 @@
     <version>1.0</version>
     <rightsList>
         <rights rightsURI="info:eu-repo/semantics/openAccess"/>
-        <rights rightsURI="https://qa.dataverse.org/api/datasets/:persistentId/versions/1.0/customlicense?persistentId=doi:10.5072/FK2/WKHHOJ">termsOfUse</rights>
+        <rights rightsURI="http://creativecommons.org/publicdomain/zero/1.0" rightsIdentifier="CC0-1.0" rightsIdentifierScheme="SPDX" schemeURI="https://spdx.org/licenses/" xml:lang="en">Creative Commons CC0 1.0 Universal Public Domain Dedication.</rights>
     </rightsList>
     <descriptions>
-        <description descriptionType="Abstract">&lt;p&gt;Description1&lt;b&gt;This should be bold&lt;/b&gt;&lt;u&gt;This should be underlined&lt;/u&gt;&lt;i&gt;This should be italicized&lt;/i&gt;</description>
-        <description descriptionType="Abstract">&lt;p&gt;Description2&lt;br&gt;This should be the beginning of a line&lt;/br&gt;&lt;ul&gt;&lt;li&gt;item1&lt;/li&gt;&lt;li&gt;item2&lt;/li&gt;&lt;/ul&gt;</description>
+        <description descriptionType="Abstract">&amp;lt;p&amp;gt;Description1&amp;lt;b&amp;gt;This should be bold&amp;lt;/b&amp;gt;&amp;lt;u&amp;gt;This should be underlined&amp;lt;/u&amp;gt;&amp;lt;i&amp;gt;This should be italicized&amp;lt;/i&amp;gt;</description>
+        <description descriptionType="Abstract">&amp;lt;p&amp;gt;Description2&amp;lt;br&amp;gt;This should be the beginning of a line&amp;lt;/br&amp;gt;&amp;lt;ul&amp;gt;&amp;lt;li&amp;gt;item1&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;item2&amp;lt;/li&amp;gt;&amp;lt;/ul&amp;gt;</description>
         <description descriptionType="TechnicalInfo">Software Name, Software Version</description>
         <description descriptionType="TechnicalInfo">Software Name (with no Software Version entered)</description>
-        <description descriptionType="Methods">Origin of Historical Sources</description>
+        <description descriptionType="SeriesInformation">Series Name</description>
+        <description descriptionType="SeriesInformation">Series Name (with no Series Information entered)</description>
         <description descriptionType="Methods">Characteristic of Sources</description>
         <description descriptionType="Methods">Documentation and Access to Sources</description>
-        <description descriptionType="SeriesInformation">Series Information</description>
-        <description descriptionType="SeriesInformation">Series Information (with no Series Name entered)</description>
-        <description descriptionType="SeriesInformation">Series Information (with no Series Name entered)</description>
+        <description descriptionType="Methods">Origin of Historical Sources</description>
         <description descriptionType="Other">Notes</description>
     </descriptions>
     <geoLocations>
-        <geoLocation>
-            <geoLocationPlace>Production Location1</geoLocationPlace>
-        </geoLocation>
-        <geoLocation>
-            <geoLocationPlace>Production Location2</geoLocationPlace>
-        </geoLocation>
-        <geoLocation>
-            <geoLocationBox>
-                <eastBoundLongitude>2</eastBoundLongitude>
-                <northBoundLatitude>4</northBoundLatitude>
-                <westBoundLongitude>1</westBoundLongitude>
-                <southBoundLatitude>3</southBoundLatitude>
-            </geoLocationBox>
-        </geoLocation>
-        <geoLocation>
-            <geoLocationBox>
-                <southBoundLatitude>7</southBoundLatitude>
-                <westBoundLongitude>5</westBoundLongitude>
-                <eastBoundLongitude>6</eastBoundLongitude>
-                <northBoundLatitude>8</northBoundLatitude>
-            </geoLocationBox>
-        </geoLocation>
         <geoLocation>
             <geoLocationPlace>Afghanistan, State1, City1, Other1</geoLocationPlace>
         </geoLocation>
         <geoLocation>
             <geoLocationPlace>Algeria, State2, City2, Other2</geoLocationPlace>
+        </geoLocation>
+        <geoLocation>
+            <geoLocationBox>
+                <westBoundLongitude>1</westBoundLongitude>
+                <eastBoundLongitude>2</eastBoundLongitude>
+                <southBoundLatitude>3</southBoundLatitude>
+                <northBoundLatitude>4</northBoundLatitude>
+            </geoLocationBox>
+        </geoLocation>
+        <geoLocation>
+            <geoLocationPlace>Production Location1</geoLocationPlace>
+        </geoLocation>
+        <geoLocation>
+            <geoLocationPlace>Production Location2</geoLocationPlace>
         </geoLocation>
     </geoLocations>
     <fundingReferences>
