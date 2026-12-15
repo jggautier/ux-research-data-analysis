@@ -1,5 +1,5 @@
 <resource xmlns="http://datacite.org/schema/kernel-4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4.7/metadata.xsd">
-    <identifier identifierType="DOI">10.70122/FK2/GEK5J3</identifier>
+    <identifier identifierType="DOI">10.5072/FK2/Q0HOTP</identifier>
     <creators>
         <creator>
             <creatorName nameType="Personal">Finch, Fiona</creatorName>
@@ -62,7 +62,7 @@
         </creator>
     </creators>
     <titles>
-        <title>CC0 dataset</title>
+        <title>Testing many fields with custom terms dataset</title>
         <title titleType="Subtitle">Subtitle</title>
         <title titleType="AlternativeTitle">Alternative Title</title>
     </titles>
@@ -153,10 +153,10 @@
         </contributor>
     </contributors>
     <dates>
-        <date dateType="Issued">2002-01-01</date>
+        <date dateType="Issued">2026-12-15</date>
         <date dateType="Created">2001-01-01</date>
         <date dateType="Submitted">2003-01-01</date>
-        <date dateType="Collected">/2001</date>
+        <date dateType="Collected">2000/2001</date>
         <date dateType="Collected">2002-05/2002-06</date>
         <date dateType="Collected">2003-05-03/2003-05-04</date>
         <date dateType="Collected">2004/</date>
@@ -185,24 +185,28 @@
         <alternateIdentifier alternateIdentifierType=":unav">https://nogagencyvalue.org/1234</alternateIdentifier>
     </alternateIdentifiers>
     <relatedIdentifiers>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ARK">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="arXiv">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="bibcode">12345</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ARK">aaaaa</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="arXiv">bbbbb</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="bibcode">ccccc</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="cstr">CSTR:16666.11.nbsdc.J0V2mNIU</relatedIdentifier>
         <relatedIdentifier relationType="IsCitedBy" relatedIdentifierType="DOI">10.70122/FK2/AAAAAA</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="DOI">10.70122/FK2/BBBBBB</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="DOI">10.70122/FK2/CCCCCC</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="EAN13">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="EISSN">12345</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="EAN13">ddddd</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="EISSN">eeeee</relatedIdentifier>
         <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="Handle">hdl:1902.1/00021</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ISBN">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ISSN">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ISTC">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="LISSN">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="LSID">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="PMID">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="PURL">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="UPC">12345</relatedIdentifier>
-        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="URN">12345</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ISBN">fffff</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ISSN">ggggg</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="ISTC">hhhhh</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="LISSN">iiiii</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="LSID">jjjjj</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="PMID">kkkkk</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="PURL">lllll</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="UPC">mmmmmm</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" schemeURI="https://url1.org" relatedIdentifierType="URL">https://url1.org</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" schemeURI="https://url3.org" relatedIdentifierType="URL">https://url3.org</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" schemeURI="https://url4.org" relatedIdentifierType="URL">https://url4.org</relatedIdentifier>
+        <relatedIdentifier relationType="IsSupplementTo" relatedIdentifierType="URN">nnnnn</relatedIdentifier>
     </relatedIdentifiers>
     <sizes>
         <size>39922</size>
@@ -212,10 +216,10 @@
         <format>image/png</format>
         <format>text/tab-separated-values</format>
     </formats>
-    <version>DRAFT</version>
+    <version>1.0</version>
     <rightsList>
         <rights rightsURI="info:eu-repo/semantics/openAccess"/>
-        <rights rightsURI="http://creativecommons.org/publicdomain/zero/1.0" rightsIdentifier="CC0-1.0" rightsIdentifierScheme="SPDX" schemeURI="https://spdx.org/licenses/" xml:lang="en">Creative Commons CC0 1.0 Universal Public Domain Dedication.</rights>
+        <rights rightsURI="https://dataverse-internal.iq.harvard.edu/api/datasets/:persistentId/versions/1.0/customlicense?persistentId=doi:10.5072/FK2/Q0HOTP">Custom terms specific to this dataset</rights>
     </rightsList>
     <descriptions>
         <description descriptionType="Abstract">&amp;lt;p&amp;gt;Description1&amp;lt;b&amp;gt;This should be bold&amp;lt;/b&amp;gt;&amp;lt;u&amp;gt;This should be underlined&amp;lt;/u&amp;gt;&amp;lt;i&amp;gt;This should be italicized&amp;lt;/i&amp;gt;</description>
@@ -224,10 +228,10 @@
         <description descriptionType="TechnicalInfo">Software Name (with no Software Version entered)</description>
         <description descriptionType="SeriesInformation">Series Name</description>
         <description descriptionType="SeriesInformation">Series Name (with no Series Information entered)</description>
-        <description descriptionType="Methods">Characteristic of Sources</description>
-        <description descriptionType="Methods">Documentation and Access to Sources</description>
         <description descriptionType="Methods">Origin of Historical Sources</description>
+        <description descriptionType="Methods">Documentation and Access to Sources</description>
         <description descriptionType="Other">Notes</description>
+        <description descriptionType="Methods">Characteristic of Sources</description>
     </descriptions>
     <geoLocations>
         <geoLocation>
@@ -242,6 +246,14 @@
                 <eastBoundLongitude>2</eastBoundLongitude>
                 <southBoundLatitude>3</southBoundLatitude>
                 <northBoundLatitude>4</northBoundLatitude>
+            </geoLocationBox>
+        </geoLocation>
+        <geoLocation>
+            <geoLocationBox>
+                <westBoundLongitude>5</westBoundLongitude>
+                <eastBoundLongitude>6</eastBoundLongitude>
+                <southBoundLatitude>7</southBoundLatitude>
+                <northBoundLatitude>8</northBoundLatitude>
             </geoLocationBox>
         </geoLocation>
         <geoLocation>
