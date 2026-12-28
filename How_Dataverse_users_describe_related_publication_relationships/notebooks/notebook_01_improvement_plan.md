@@ -12,10 +12,8 @@ Existing code checked: `common_functions.safe_merge` (already used). No other fu
 - **Relation type is empty in 79.9% of cleaned rows, and 9 of 62 installations have zero values.** The notebook keeps these rows because the installation shows the field, but it can't tell "user left it blank" from "entry was deposited before the field existed". Add a per-installation fill rate and consider a flag column for deposits older than the field. This is the most important analytical gap for the research question.
 - **A summary funnel.** Print one table at the end: raw rows, then after each removal (non-standard fields, no locator, duplicates, no relation type field). The `keepRules` loop already prints this, but the earlier removals are not in it.
 - **Value counts for the qualifier fields.** Show `publicationIDType` and `publicationRelationType` value counts after cleaning (`issn` has 36k rows, `doi` 32k, which looks worth a look) and check for case variants like `arXiv` vs `arxiv`.
-- **Trailing whitespace.** 800 citations, 76 ID numbers and 143 URLs have leading or trailing whitespace. It doesn't create extra duplicates today (I checked: normalized and exact duplicate counts are both 1,786), but strip it in a cleaning step, or at least report it.
 
 ### 4. Prose and structure
-- Check the hardcoded "36 entries" and "nine repositories" in the RODBUCK markdown against the data with a small assert or an f-string.
 - The notebook mixes output formats (`display`, `print`, bare last-line expressions). Use one.
 - Imports are already in the first cell; `os.path.join` and `Path` are both used. Pick one.
 
